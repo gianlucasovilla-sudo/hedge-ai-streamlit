@@ -1,0 +1,67 @@
+{
+  "feature_names": [
+    "ret_1d",
+    "ret_5d",
+    "ret_20d",
+    "ret_60d",
+    "ret_120d",
+    "ret_252d",
+    "vol_garch_ann",
+    "vol_hist_20d",
+    "vol_hist_60d",
+    "roc_20d",
+    "roc_60d",
+    "price_ma20_ratio",
+    "price_ma60_ratio",
+    "rsi_14",
+    "sharpe_20d",
+    "sharpe_60d",
+    "zscore_252d",
+    "adx_14",
+    "atr_14_norm",
+    "hl_range_20d",
+    "vol_change_5d",
+    "skew_20d",
+    "kurt_20d",
+    "vol_regime",
+    "ret_vol_divergence",
+    "seasonality_sin",
+    "seasonality_cos",
+    "quarter_sin",
+    "quarter_cos",
+    "sharpe_120d",
+    "price_ma120_ratio",
+    "vol_hist_120d",
+    "vol_term_struct"
+  ],
+  "strategy_labels": {
+    "0": "SHORT_HEDGE",
+    "1": "PROTECTIVE_PUT",
+    "2": "COVERED_CALL",
+    "3": "COLLAR",
+    "4": "FORWARD_SWAP"
+  },
+  "best_model": "RandomForest",
+  "test_accuracy": 0.9888,
+  "test_macro_f1": 0.982,
+  "config": {
+    "put_otm_factor": 0.92,
+    "call_otm_factor": 1.08,
+    "risk_free_rate": 0.05,
+    "random_seed": 42,
+    "hedge_horizon": 60,
+    "step_size": 10,
+    "min_lookback": 290,
+    "test_frac": 0.2
+  },
+  "all_models": {
+    "RandomForest": {
+      "accuracy": 0.9888,
+      "f1": 0.982
+    },
+    "XGBoost": {
+      "accuracy": 0.9867,
+      "f1": 0.9801
+    }
+  }
+}

@@ -1,0 +1,38 @@
+# Large generated data files
+data/processed/
+
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.env
+*.local
+node_modules/
+dist/
+.claude/
+# Personal & business docs
+*.pdf
+fotome.jpg
+foto_ale.jpeg
+foto*.jpg
+foto*.jpeg
+Image*.png
+pdf\ cliente\ .png
+# Backup model files (keep only primary .pkl)
+models/*.bak
+models/*.backup
+models/*.pkl.bak
+models/*.pkl.backup
+# Large xlsx / docx business files
+VC\ e\ Bandi*.xlsx
+BUSINESS\ PLAN*.docx
+HedgeAI_Investor*.docx
+HedgeAI_Dossier*.docx
+HedgeAI_Roadmap*.docx
+HedgeAI_Criticism*.docx
+Prospetto*.docx
+broker*.docx
+SKEMA*.docx
+criticism*.docx
+Bando\ UNIBG/
+CV*.pdf
